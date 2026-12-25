@@ -61,4 +61,8 @@ make fullclean  # destroys the build folder, requires running 'make config' agai
 make localclean # cleans this repo folder
 ```
 
+## Write-ups
 
+I wrote about this on my blog:
+
+- [Progress on ESP32 and FreeRTOS](https://blog.herlein.com/post/freertos-helper-esp32/)
